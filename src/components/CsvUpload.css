@@ -1,76 +1,12 @@
-.csv-upload-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  max-width: 480px;
-  margin: 0 auto;
-}
-
-.csv-upload-zone {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 60px 40px;
-  border: 1.5px dashed rgba(255, 255, 255, 0.25);
-  border-radius: 12px;
-  cursor: pointer;
-  transition: border-color 0.2s, background 0.2s;
-  text-align: center;
-}
-
-.csv-upload-zone:hover {
-  border-color: rgba(255, 255, 255, 0.5);
-  background: rgba(255, 255, 255, 0.02);
-}
-
-.csv-upload-zone:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 2px;
-}
-
-.csv-upload-icon {
-  color: rgba(255, 255, 255, 0.4);
-  margin-bottom: 16px;
-}
-
-.csv-upload-title {
-  font-family: "Courier New", Courier, monospace;
-  font-size: 18px;
-  font-weight: 700;
-  color: #fff;
-  margin-bottom: 8px;
-}
-
-.csv-upload-hint {
-  font-family: "Courier New", Courier, monospace;
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.5);
-  margin-bottom: 12px;
-}
-
-.csv-upload-formats {
-  font-family: "Courier New", Courier, monospace;
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.3);
-  letter-spacing: 0.5px;
-}
-
-.csv-upload-error {
-  margin-top: 16px;
-  padding: 12px 20px;
-  border: 1px solid rgba(255, 80, 80, 0.4);
-  border-radius: 8px;
-  background: rgba(255, 80, 80, 0.08);
-  color: #ff6b6b;
-  font-family: "Courier New", Courier, monospace;
-  font-size: 13px;
-  text-align: center;
-}
-
-.csv-upload-input {
-  display: none;
-}
+.csv-upload-container { width: min(100%, 640px); margin: 0 auto; text-align: center; }
+.csv-upload-container::before { content: "READY WHEN YOU ARE"; display: block; margin-bottom: 14px; color: var(--accent); font: 500 11px "DM Mono", monospace; letter-spacing: .18em; }
+.csv-upload-zone { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; min-height: 330px; padding: 56px 40px; border: 1px dashed rgba(88,224,193,.42); border-radius: 24px; background: linear-gradient(145deg, rgba(18,38,58,.86), rgba(10,22,35,.7)); cursor: pointer; transition: border-color .2s, background .2s, transform .2s, box-shadow .2s; text-align: center; box-shadow: 0 20px 70px rgba(0,0,0,.2); }
+.csv-upload-zone::after { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(255,255,255,.06); border-radius: 17px; pointer-events: none; }
+.csv-upload-zone:hover { border-color: var(--accent); background: linear-gradient(145deg, rgba(23,55,71,.9), rgba(10,26,39,.8)); transform: translateY(-3px); box-shadow: 0 26px 80px rgba(0,0,0,.28), 0 0 0 4px rgba(88,224,193,.06); }
+.csv-upload-icon { color: var(--accent); margin-bottom: 18px; }
+.csv-upload-title { font: 700 23px "Space Grotesk", sans-serif; color: var(--text); margin-bottom: 10px; }
+.csv-upload-hint { font: 400 14px "Space Grotesk", sans-serif; color: var(--text-dim); margin-bottom: 14px; }
+.csv-upload-formats { font: 500 10px "DM Mono", monospace; color: var(--text-muted); letter-spacing: .08em; }
+.csv-upload-error { margin-top: 16px; padding: 12px 18px; border: 1px solid rgba(255,124,131,.42); border-radius: 12px; background: rgba(255,124,131,.09); color: var(--danger); font: 500 13px "DM Mono", monospace; }
+.csv-upload-input { display: none; }
+@media (max-width: 480px) { .csv-upload-zone { min-height: 280px; padding: 42px 22px; border-radius: 18px; } .csv-upload-title { font-size: 20px; } }
