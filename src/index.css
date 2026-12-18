@@ -4,31 +4,36 @@
 
 :root {
   --bg: #07101b;
-  --bg-deep: #050b13;
-  --bg-surface: rgba(15, 29, 45, .78);
-  --bg-raised: #12263a;
-  --border: rgba(157, 190, 214, .16);
-  --border-strong: rgba(157, 190, 214, .32);
-  --text: #edf5f7;
-  --text-dim: #a7bbc7;
-  --text-muted: #617887;
-  --accent: #58e0c1;
-  --accent-strong: #25b89b;
-  --accent-soft: rgba(88, 224, 193, .12);
-  --warm: #ffcc76;
-  --danger: #ff7c83;
+  --bg-deep: #040a12;
+  --bg-surface: rgba(18, 37, 57, .46);
+  --bg-raised: rgba(30, 58, 81, .58);
+  --glass: rgba(22, 49, 70, .42);
+  --glass-strong: rgba(35, 75, 95, .56);
+  --glass-highlight: rgba(205, 255, 248, .16);
+  --border: rgba(190, 235, 239, .18);
+  --border-strong: rgba(190, 235, 239, .38);
+  --text: #f2fbfb;
+  --text-dim: #b4cbd0;
+  --text-muted: #718b94;
+  --accent: #69f0d0;
+  --accent-strong: #2cc9a7;
+  --accent-soft: rgba(105, 240, 208, .14);
+  --warm: #ffd38b;
+  --danger: #ff8991;
+  --glass-shadow: 0 24px 70px rgba(0, 0, 0, .25), inset 0 1px rgba(255,255,255,.09);
 }
 
-html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; background: var(--bg); }
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; background: var(--bg-deep); }
 body {
   font-family: "Space Grotesk", system-ui, sans-serif;
-  background: radial-gradient(circle at 50% -20%, rgba(57,124,163,.22), transparent 42rem), radial-gradient(circle at 100% 100%, rgba(22,115,98,.12), transparent 34rem), var(--bg);
+  background: radial-gradient(circle at 15% 0%, rgba(93, 196, 210, .22), transparent 32rem), radial-gradient(circle at 90% 20%, rgba(99, 71, 177, .18), transparent 30rem), radial-gradient(circle at 50% 100%, rgba(29, 164, 139, .14), transparent 36rem), var(--bg-deep);
   color: var(--text); min-height: 100vh; overflow-x: hidden;
 }
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(to bottom, black, transparent 90%); }
 button, input { font: inherit; }
 button { -webkit-tap-highlight-color: transparent; }
 ::-webkit-scrollbar { width: 7px; }
 ::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: rgba(157,190,214,.22); border-radius: 999px; }
-::-webkit-scrollbar-thumb:hover { background: rgba(157,190,214,.38); }
+::-webkit-scrollbar-thumb { background: rgba(190,235,239,.24); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(190,235,239,.44); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
