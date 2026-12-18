@@ -1,13 +1,13 @@
-.header { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; height: 68px; padding: 0 36px; border-bottom: 1px solid var(--border); background: rgba(7,16,27,.82); backdrop-filter: blur(18px); z-index: 100; }
+.header { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 36px; border-bottom: 1px solid var(--border); background: linear-gradient(180deg, rgba(19, 48, 67, .72), rgba(8, 21, 34, .42)); backdrop-filter: blur(26px) saturate(160%); -webkit-backdrop-filter: blur(26px) saturate(160%); box-shadow: 0 10px 38px rgba(0,0,0,.16), inset 0 1px var(--glass-highlight); z-index: 100; }
 .header-left { display: flex; align-items: center; gap: 28px; }
-.header-logo { display: inline-flex; align-items: center; gap: 10px; font: 700 15px "Space Grotesk", sans-serif; letter-spacing: .18em; color: var(--text); text-transform: uppercase; }
-.header-logo::before { content: "✦"; color: var(--accent); font-size: 19px; letter-spacing: 0; }
+.header-logo { display: inline-flex; align-items: center; gap: 10px; font: 700 15px "Space Grotesk", sans-serif; letter-spacing: .18em; color: var(--text); text-transform: uppercase; text-shadow: 0 1px 16px rgba(105,240,208,.22); }
+.header-logo::before { content: "✦"; color: var(--accent); font-size: 19px; letter-spacing: 0; filter: drop-shadow(0 0 8px rgba(105,240,208,.6)); }
 .header-nav { display: flex; gap: 6px; }
-.header-nav-btn { padding: 8px 14px; border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--text-muted); font: 500 10px "DM Mono", monospace; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: color .2s, border-color .2s, background .2s; }
-.header-nav-btn:hover { color: var(--text); }
-.header-nav-btn.active { color: var(--accent); border-color: rgba(88,224,193,.28); background: var(--accent-soft); }
+.header-nav-btn { padding: 8px 14px; border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--text-muted); font: 500 10px "DM Mono", monospace; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: color .2s, border-color .2s, background .2s, box-shadow .2s; }
+.header-nav-btn:hover { color: var(--text); background: rgba(255,255,255,.05); }
+.header-nav-btn.active { color: var(--accent); border-color: rgba(105,240,208,.34); background: linear-gradient(135deg, rgba(105,240,208,.18), rgba(105,240,208,.05)); box-shadow: inset 0 1px rgba(255,255,255,.13), 0 6px 18px rgba(0,0,0,.12); }
 .header-actions { display: flex; gap: 8px; }
-.header-btn { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 10px; background: rgba(255,255,255,.025); color: var(--text-dim); cursor: pointer; transition: color .15s, border-color .15s, background .15s, transform .15s; }
-.header-btn:hover { color: var(--accent); border-color: rgba(88,224,193,.42); background: var(--accent-soft); transform: translateY(-1px); }
+.header-btn { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid var(--border); border-radius: 13px; background: rgba(255,255,255,.055); color: var(--text-dim); cursor: pointer; box-shadow: inset 0 1px rgba(255,255,255,.1), 0 8px 20px rgba(0,0,0,.12); transition: color .15s, border-color .15s, background .15s, transform .15s; }
+.header-btn:hover { color: var(--accent); border-color: rgba(105,240,208,.48); background: rgba(105,240,208,.14); transform: translateY(-1px); }
 @media (max-width: 768px) { .header { padding: 0 18px; } .header-left { gap: 12px; } .header-nav { gap: 2px; } .header-nav-btn { padding: 7px 9px; font-size: 9px; } }
-@media (max-width: 480px) { .header { height: 60px; } .header-logo { font-size: 12px; letter-spacing: .12em; } .header-logo::before { font-size: 15px; } .header-nav-btn { padding: 6px 7px; font-size: 8px; } .header-btn { width: 32px; height: 32px; } }
+@media (max-width: 480px) { .header { height: 62px; } .header-logo { font-size: 12px; letter-spacing: .12em; } .header-logo::before { font-size: 15px; } .header-nav-btn { padding: 6px 7px; font-size: 8px; } .header-btn { width: 33px; height: 33px; } }
