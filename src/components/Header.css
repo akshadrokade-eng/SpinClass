@@ -1,126 +1,13 @@
-.header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 48px;
-  padding: 0 32px;
-  border-bottom: 1px solid var(--border);
-  z-index: 100;
-}
-
-.header-left {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.header-logo {
-  font-family: "Courier New", Courier, monospace;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  color: var(--text);
-  text-transform: uppercase;
-}
-
-.header-nav {
-  display: flex;
-  gap: 4px;
-}
-
-.header-nav-btn {
-  padding: 6px 14px;
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--text-dim);
-  font-family: "Courier New", Courier, monospace;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: color 0.2s, border-color 0.2s, background 0.2s;
-}
-
-.header-nav-btn:hover {
-  color: var(--text);
-}
-
-.header-nav-btn.active {
-  color: var(--text);
-  border-color: var(--border-strong);
-}
-
-.header-nav-btn:focus-visible {
-  outline: 2px solid var(--text);
-  outline-offset: 2px;
-}
-
-.header-actions {
-  display: flex;
-  gap: 6px;
-}
-
-.header-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--text-dim);
-  cursor: pointer;
-  transition: color 0.15s, border-color 0.15s;
-}
-
-.header-btn:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-}
-
-.header-btn:focus-visible {
-  outline: 2px solid var(--text);
-  outline-offset: 2px;
-}
-
-@media (max-width: 768px) {
-  .header {
-    padding: 0 20px;
-  }
-
-  .header-left {
-    gap: 12px;
-  }
-
-  .header-nav {
-    gap: 2px;
-  }
-
-  .header-nav-btn {
-    padding: 5px 10px;
-    font-size: 9px;
-  }
-}
-
-@media (max-width: 480px) {
-  .header-logo {
-    font-size: 12px;
-    letter-spacing: 2px;
-  }
-
-  .header-nav-btn {
-    padding: 4px 8px;
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
-
-  .header-btn {
-    width: 28px;
-    height: 28px;
-  }
-}
+.header { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; height: 68px; padding: 0 36px; border-bottom: 1px solid var(--border); background: rgba(7,16,27,.82); backdrop-filter: blur(18px); z-index: 100; }
+.header-left { display: flex; align-items: center; gap: 28px; }
+.header-logo { display: inline-flex; align-items: center; gap: 10px; font: 700 15px "Space Grotesk", sans-serif; letter-spacing: .18em; color: var(--text); text-transform: uppercase; }
+.header-logo::before { content: "✦"; color: var(--accent); font-size: 19px; letter-spacing: 0; }
+.header-nav { display: flex; gap: 6px; }
+.header-nav-btn { padding: 8px 14px; border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--text-muted); font: 500 10px "DM Mono", monospace; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: color .2s, border-color .2s, background .2s; }
+.header-nav-btn:hover { color: var(--text); }
+.header-nav-btn.active { color: var(--accent); border-color: rgba(88,224,193,.28); background: var(--accent-soft); }
+.header-actions { display: flex; gap: 8px; }
+.header-btn { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 10px; background: rgba(255,255,255,.025); color: var(--text-dim); cursor: pointer; transition: color .15s, border-color .15s, background .15s, transform .15s; }
+.header-btn:hover { color: var(--accent); border-color: rgba(88,224,193,.42); background: var(--accent-soft); transform: translateY(-1px); }
+@media (max-width: 768px) { .header { padding: 0 18px; } .header-left { gap: 12px; } .header-nav { gap: 2px; } .header-nav-btn { padding: 7px 9px; font-size: 9px; } }
+@media (max-width: 480px) { .header { height: 60px; } .header-logo { font-size: 12px; letter-spacing: .12em; } .header-logo::before { font-size: 15px; } .header-nav-btn { padding: 6px 7px; font-size: 8px; } .header-btn { width: 32px; height: 32px; } }
